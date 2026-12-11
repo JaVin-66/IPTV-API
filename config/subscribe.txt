@@ -6,16 +6,14 @@
 https://raw.githubusercontent.com/Guovin/iptv-database/master/result.txt
 https://raw.githubusercontent.com/iptv-org/iptv/gh-pages/countries/cn.m3u
 https://raw.githubusercontent.com/iptv-org/iptv/master/streams/cn.m3u
-https://raw.githubusercontent.com/suxuang/myIPTV/main/ipv6.m3u
+https://raw.githubusercontent.com/suxuang/myIPTV/main/ipv4.m3u
 https://raw.githubusercontent.com/kimwang1978/collect-tv-txt/main/merged_output.txt
 https://raw.githubusercontent.com/xzw832/cmys/main/S_CCTV.txt
 https://raw.githubusercontent.com/xzw832/cmys/main/S_weishi.txt
 https://raw.githubusercontent.com/asdjkl6/tv/tv/.m3u/整套直播源/测试/整套直播源/l.txt
 https://raw.githubusercontent.com/asdjkl6/tv/tv/.m3u/整套直播源/测试/整套直播源/kk.txt
 https://raw.githubusercontent.com/yuanzl77/IPTV/master/live.txt
-https://raw.githubusercontent.com/fanmingming/live/main/tv/m3u/ipv6.m3u
-https://raw.githubusercontent.com/vbskycn/iptv/master/tv/iptv6.txt
-https://raw.githubusercontent.com/vbskycn/iptv/master/tv/iptv4.txt
+https://live.zbds.top/tv/iptv4.m3u
 https://raw.githubusercontent.com/YueChan/Live/main/APTV.m3u
 https://raw.githubusercontent.com/reysc/M3U8/master/museall.m3u
 https://raw.githubusercontent.com/YanG-1989/m3u/main/Gather.m3u
@@ -23,6 +21,61 @@ https://raw.bgithub.xyz/wwb521/live/refs/heads/main/tv.m3u
 https://raw.githubusercontent.com/cupid940322/iptv-playlist/main/result.m3u8
 https://raw.githubusercontent.com/cupid940322/iptv-playlist/main/china-local.m3u8
 https://raw.githubusercontent.com/cupid940322/iptv-playlist/main/china-local-by-city.m3u8
+
+# 以下订阅源列表，未必可用，具体需检测
+# 广东广电 IPTV
+https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/%E5%B9%BF%E4%B8%9Ciptv.m3u
+
+# 广东电信 IPTV
+https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/%E5%B9%BF%E4%B8%9C%E7%94%B5%E4%BF%A1iptv.m3u
+
+# 广东电信 RTSP IPTV
+https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/%E5%B9%BF%E4%B8%9C%E7%94%B5%E4%BF%A1RTSP.m3u
+
+# 广东电信 IPTV 组播
+https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/%E5%B9%BF%E4%B8%9C%E7%94%B5%E4%BF%A1IPTV%E7%BB%84%E6%92%AD.m3u
+
+# 广东联通 IPTV
+https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/%E5%B9%BF%E4%B8%9C%E8%81%94%E9%80%9A.m3u
+
+# 广东联通 IPTV 组播
+https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/%E5%B9%BF%E4%B8%9C%E8%81%94%E9%80%9A%E7%BB%84%E6%92%AD.m3u
+
+# 广东移动 IPTV 组播
+https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/%E5%B9%BF%E4%B8%9C%E7%A7%BB%E5%8A%A8%E7%BB%84%E6%92%AD.m3u
+
+# 广东有线 IPTV 组播
+https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/%E5%B9%BF%E4%B8%9C%E6%9C%89%E7%BA%BF%E7%BB%84%E6%92%AD.m3u
+
+# 汕头移动 IPTV
+https://raw.githubusercontent.com/wsaddede/iptv/main/%E5%B9%BF%E4%B8%9C%E6%B1%95%E5%A4%B4%E7%A7%BB%E5%8A%A8.txt
+
+# 汕头移动酒店电视源
+https://raw.githubusercontent.com/wsaddede/iptv/main/%E5%B9%BF%E4%B8%9C%E6%B1%95%E5%A4%B4%E7%A7%BB%E5%8A%A8%E9%85%92%E5%BA%97%E7%94%B5%E8%A7%86%E6%BA%90.txt
+
+# 揭阳揭西电信 IPTV
+https://raw.githubusercontent.com/wsaddede/iptv/main/%E5%B9%BF%E4%B8%9C%E6%8F%AD%E9%98%B3%E6%8F%AD%E8%A5%BF%E7%94%B5%E4%BF%A1.txt
+
+# 揭阳揭西联通 IPTV
+https://raw.githubusercontent.com/wsaddede/iptv/main/%E5%B9%BF%E4%B8%9C%E6%8F%AD%E9%98%B3%E6%8F%AD%E8%A5%BF%E8%81%94%E9%80%9A.txt
+
+# 梅州联通酒店电视源
+https://raw.githubusercontent.com/wsaddede/iptv/main/%E5%B9%BF%E4%B8%9C%E6%A2%85%E5%B7%9E%E8%81%94%E9%80%9A%E9%85%92%E5%BA%97%E6%BA%90.txt
+
+# 广东地方代理高清
+https://raw.githubusercontent.com/wsaddede/iptv/main/%E5%B9%BF%E4%B8%9C%E5%9C%B0%E6%96%B9%E4%BB%A3%E7%90%86%E9%AB%98%E6%B8%85.txt
+
+# 云浮移动 IPTV
+https://raw.githubusercontent.com/wsaddede/iptv/main/%E5%B9%BF%E4%B8%9C%E4%BA%91%E6%B5%AE%E7%A7%BB%E5%8A%A8.txt
+
+# 珠海电信酒店电视源
+https://raw.githubusercontent.com/wsaddede/iptv/main/%E5%B9%BF%E4%B8%9C%E7%8F%A0%E6%B5%B7%E7%94%B5%E4%BF%A1%E9%85%92%E5%BA%97.txt
+
+# 东莞电信内网单播
+https://raw.githubusercontent.com/wsaddede/iptv/main/%E5%B9%BF%E4%B8%9C%E4%B8%9C%E8%8E%9E%E7%94%B5%E4%BF%A1%28%E5%86%85%E7%BD%91%E5%8D%95%E6%92%AD%29.m3u
+
+# 广州联通内网单播
+https://raw.githubusercontent.com/wsaddede/iptv/main/%E5%B9%BF%E4%B8%9C%E5%B9%BF%E5%B7%9E%E5%B8%82%E8%81%94%E9%80%9A%28%E5%86%85%E7%BD%91%E5%8D%95%E6%92%AD%29.m3u
 
 
 
