@@ -22,7 +22,18 @@ https://raw.githubusercontent.com/cupid940322/iptv-playlist/main/china-local-by-
 https://raw.githubusercontent.com/Free-TV/IPTV/master/playlist.m3u8
 https://raw.githubusercontent.com/alantang1977/iptv_api/refs/heads/main/output/live_ipv4.m3u
 
-
+# 中国移动（广东单播）
+https://chinaiptv.pages.dev/Unicast/guangdong/mobile.txt
+# 中国移动（广东组播）
+https://chinaiptv.pages.dev/Multicast/guangdong/mobile.txt
+# 中国联通（广东单播）
+https://chinaiptv.pages.dev/Unicast/guangdong/unicom.txt
+# 中国联通（广东组播）
+https://chinaiptv.pages.dev/Multicast/guangdong/unicom.txt
+# 中国电信（广东单播）
+https://chinaiptv.pages.dev/Unicast/guangdong/telecom.txt
+# 中国电信（广东组播）
+https://chinaiptv.pages.dev/Multicast/guangdong/telecom.txt
 
 
 
