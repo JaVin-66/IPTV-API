@@ -3,27 +3,58 @@
 # This is a list of subscription sources, with one subscription address per line
 # Supports setting UA: https://xxx.com/subscribe.m3u UA="xxx"
 
+
+# 1. 中国频道及综合直播源
+# 中国 IPTV（iptv-org 中国频道）
 https://raw.githubusercontent.com/iptv-org/iptv/gh-pages/countries/cn.m3u
+# 中国 IPTV（iptv-org 中国频道 streams）
 https://raw.githubusercontent.com/iptv-org/iptv/master/streams/cn.m3u
+# 中国 IPTV（myIPTV IPv4 综合直播源）
 https://raw.githubusercontent.com/suxuang/myIPTV/main/ipv4.m3u
-https://raw.githubusercontent.com/xzw832/cmys/main/S_CCTV.txt
-https://raw.githubusercontent.com/xzw832/cmys/main/S_weishi.txt
-https://raw.githubusercontent.com/asdjkl6/tv/tv/.m3u/整套直播源/测试/整套直播源/l.txt
-https://raw.githubusercontent.com/asdjkl6/tv/tv/.m3u/整套直播源/测试/整套直播源/kk.txt
-https://live.zbds.top/tv/iptv4.m3u
-https://raw.githubusercontent.com/reysc/M3U8/master/museall.m3u
+# 中国 IPTV（YanG 综合聚合直播源）
 https://raw.githubusercontent.com/YanG-1989/m3u/main/Gather.m3u
-https://raw.bgithub.xyz/wwb521/live/refs/heads/main/tv.m3u
+# 中国 IPTV（cupid 综合直播源）
 https://raw.githubusercontent.com/cupid940322/iptv-playlist/main/result.m3u8
-https://raw.githubusercontent.com/cupid940322/iptv-playlist/main/china-local.m3u8
-https://raw.githubusercontent.com/cupid940322/iptv-playlist/main/china-local-by-city.m3u8
-
-# 以下为新增
-https://raw.githubusercontent.com/Free-TV/IPTV/master/playlist.m3u8
+# 中国 IPTV（alantang IPv4 综合直播源）
 https://raw.githubusercontent.com/alantang1977/iptv_api/refs/heads/main/output/live_ipv4.m3u
+# 中国 IPTV（wwb521 综合直播源）
+https://raw.bgithub.xyz/wwb521/live/refs/heads/main/tv.m3u
+# 中国 IPTV（zbds IPv4 综合直播源）
+https://live.zbds.top/tv/iptv4.m3u
+# 中国 IPTV（asdjkl6 整套直播源 L）
+https://raw.githubusercontent.com/asdjkl6/tv/tv/.m3u/整套直播源/测试/整套直播源/l.txt
+# 中国 IPTV（asdjkl6 整套直播源 KK）
+https://raw.githubusercontent.com/asdjkl6/tv/tv/.m3u/整套直播源/测试/整套直播源/kk.txt
+# 中国 IPTV（IPTV365 标准版 TXT）
+https://live.liulian.ink/live.txt
+# 中国 IPTV（APTV 综合直播源）
+https://raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u
+# 中国 IPTV（iptvjs 央视）
+https://raw.githubusercontent.com/iptvjs/iptv/main/o_s_cn_cctv.m3u
+# 中国 IPTV（iptvjs 国内频道）
+https://raw.githubusercontent.com/iptvjs/iptv/main/ew_cn.m3u
+# 中国 IPTV（iptvjs 卫视频道）
+https://raw.githubusercontent.com/iptvjs/iptv/main/ew_ws.m3u
+# 中国 IPTV（iptvjs IPv4）
+https://raw.githubusercontent.com/iptvjs/iptv/main/vbskycn_ipv4.m3u
+# 中国 IPTV（iptvjs 稳定最新源）
+https://raw.githubusercontent.com/iptvjs/iptv/main/hc_cntv.m3u
+# 中国 IPTV（reysc 综合直播源）
+https://raw.githubusercontent.com/reysc/M3U8/master/museall.m3u
+
+# 2. 全球及海外频道
+# 全球 IPTV（Free-TV 免费频道）
+https://raw.githubusercontent.com/Free-TV/IPTV/master/playlist.m3u8
+# 全球 IPTV（iptv-org 全球频道合集）
 https://iptv-org.github.io/iptv/index.m3u
+# IPTV-Sources（IPTV直播源收集整合项目）
+https://raw.githubusercontent.com/cs3306/IPTV-Sources/main/data/output/iptv_collection.m3u
 
-
+# 3. 地方及城市频道
+# 中国 IPTV（全国地方频道）
+https://raw.githubusercontent.com/cupid940322/iptv-playlist/main/china-local.m3u8
+# 中国 IPTV（全国地方频道·按城市分类）
+https://raw.githubusercontent.com/cupid940322/iptv-playlist/main/china-local-by-city.m3u8
 # 中国移动（广东单播）
 https://chinaiptv.pages.dev/Unicast/guangdong/mobile.txt
 # 中国移动（广东组播）
@@ -36,7 +67,6 @@ https://chinaiptv.pages.dev/Multicast/guangdong/unicom.txt
 https://chinaiptv.pages.dev/Unicast/guangdong/telecom.txt
 # 中国电信（广东组播）
 https://chinaiptv.pages.dev/Multicast/guangdong/telecom.txt
-
 
 
 [WHITELIST]
