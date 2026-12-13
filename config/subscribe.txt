@@ -40,6 +40,7 @@ https://raw.githubusercontent.com/cupid940322/iptv-playlist/main/china-local-by-
 
 # 3.临时新增
 https://raw.githubusercontent.com/iptv-org/iptv/gh-pages/countries/cn.m3u
+https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/live.txt
 
 
 [WHITELIST]
