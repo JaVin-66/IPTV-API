@@ -4,9 +4,62 @@
 # Supports setting UA: https://xxx.com/subscribe.m3u UA="xxx"
 
 
+# 1. 中国频道及综合直播源
+# 中国 IPTV（iptv-org 中国频道）
+https://raw.githubusercontent.com/iptv-org/iptv/gh-pages/countries/cn.m3u
+# 中国 IPTV（iptv-org 中国频道 streams）
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/cn.m3u
+# 中国 IPTV（myIPTV IPv4 综合直播源）
+https://raw.githubusercontent.com/suxuang/myIPTV/main/ipv4.m3u
+# 中国 IPTV（YanG 综合聚合直播源）
+https://raw.githubusercontent.com/YanG-1989/m3u/main/Gather.m3u
+# 中国 IPTV（cupid 综合直播源）
+https://raw.githubusercontent.com/cupid940322/iptv-playlist/main/result.m3u8
+# 中国 IPTV（alantang IPv4 综合直播源）
+https://raw.githubusercontent.com/alantang1977/iptv_api/refs/heads/main/output/live_ipv4.m3u
+# 中国 IPTV（wwb521 综合直播源）
+https://raw.bgithub.xyz/wwb521/live/refs/heads/main/tv.m3u
+# 中国 IPTV（asdjkl6 整套直播源 L）
+https://raw.githubusercontent.com/asdjkl6/tv/tv/.m3u/整套直播源/测试/整套直播源/l.txt
+# 中国 IPTV（asdjkl6 整套直播源 KK）
+https://raw.githubusercontent.com/asdjkl6/tv/tv/.m3u/整套直播源/测试/整套直播源/kk.txt
+# 中国 IPTV（APTV 综合直播源）
+https://raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u
+# 中国 IPTV（iptvjs 稳定最新源）
+https://raw.githubusercontent.com/iptvjs/iptv/main/hc_cntv.m3u
+
+
+# 3.临时新增
+https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/live.txt
+http://iptv.cqshushu.com/jiekou.php?jk=m3u&token=bc23511dbc47b606110b43fbfbccfb4d
+https://iptv.cqshushu.com/ysws.php?type=m3u
+# suxuang
+https://raw.githubusercontent.com/suxuang/myIPTV/main/ipv4.m3u
+# itvlist
+https://raw.githubusercontent.com/mzky/checklist/refs/heads/master/itvlist.m3u
+# 裤佬
+https://iptv.445569.xyz/live.m3u
+# APTV 测试直播源
+https://raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u
+
 
 # 电视直播 (m3u格式)
 http://iptv.cqshushu.com/jiekou.php?jk=m3u&token=79db5694ed487c6db6203195cc91a1f7
+
+
+# 虎牙直播
+https://cdn.jsdelivr.net/gh/Kimentanm/aptv@master/m3u/ya.m3u
+# 虎牙一起看
+https://cdn.jsdelivr.net/gh/Kimentanm/aptv@refs/heads/master/m3u/yqk.m3u
+# 斗鱼一起看
+https://live.freetv.top/douyuyqk.m3u
+# YY轮播
+https://www.goodiptv.club/yylunbo.m3u?url=https://lunbo.freetv.top
+# BiliBili 直播
+https://www.goodiptv.club/bililive.m3u
+# APTV 广播源
+https://cdn.jsdelivr.net/gh/Kimentanm/aptv@master/m3u/radio.m3u
+
 
 [WHITELIST]
 # 以下是订阅源的白名单，白名单内的订阅源获取的接口将不会参与测速，始终保留至结果最前。
