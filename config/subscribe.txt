@@ -51,6 +51,21 @@ https://raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u
 https://itv.aptv.app/china-iptv/gdyd.m3u
 
 
+# 88KQ(TXT)
+http://iptv.cqshushu.com/88kq.php?p=video&type=txt&&token=bc23511dbc47b606110b43fbfbccfb4d
+# JZB(TXT)
+http://iptv.cqshushu.com/jzb25.php?type=txt&&token=bc23511dbc47b606110b43fbfbccfb4d
+# 体育2
+http://iptv.cqshushu.com/tiyu2.php?type=m3u&&token=bc23511dbc47b606110b43fbfbccfb4d
+# 体育1
+http://iptv.cqshushu.com/tiyu1.php?type=m3u&&token=bc23511dbc47b606110b43fbfbccfb4d
+# 807(TXT)
+http://iptv.cqshushu.com/iptv807.php?jk=txt&&token=bc23511dbc47b606110b43fbfbccfb4d
+# 电视直播 (TXT格式)
+http://iptv.cqshushu.com/jiekou.php?jk=txt&token=bc23511dbc47b606110b43fbfbccfb4d
+
+
+
 [WHITELIST]
 # 以下是订阅源的白名单，白名单内的订阅源获取的接口将不会参与测速，始终保留至结果最前。
 # This is the whitelist for subscription sources. Subscription sources in the whitelist will not participate in speed testing and will always be retained at the front of the results.
