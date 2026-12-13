@@ -19,8 +19,6 @@ https://raw.githubusercontent.com/cupid940322/iptv-playlist/main/result.m3u8
 https://raw.githubusercontent.com/alantang1977/iptv_api/refs/heads/main/output/live_ipv4.m3u
 # 中国 IPTV（wwb521 综合直播源）
 https://raw.bgithub.xyz/wwb521/live/refs/heads/main/tv.m3u
-# 中国 IPTV（zbds IPv4 综合直播源）
-https://live.zbds.top/tv/iptv4.txt
 # 中国 IPTV（asdjkl6 整套直播源 L）
 https://raw.githubusercontent.com/asdjkl6/tv/tv/.m3u/整套直播源/测试/整套直播源/l.txt
 # 中国 IPTV（asdjkl6 整套直播源 KK）
@@ -29,8 +27,7 @@ https://raw.githubusercontent.com/asdjkl6/tv/tv/.m3u/整套直播源/测试/整�
 https://raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u
 # 中国 IPTV（iptvjs 稳定最新源）
 https://raw.githubusercontent.com/iptvjs/iptv/main/hc_cntv.m3u
-# IPTV-Sources（IPTV直播源收集整合项目）
-https://raw.githubusercontent.com/cs3306/IPTV-Sources/main/data/output/iptv_collection.m3u
+
 
 # 2. 地方及城市频道
 # 中国 IPTV（全国地方频道）
@@ -39,14 +36,19 @@ https://raw.githubusercontent.com/cupid940322/iptv-playlist/main/china-local.m3u
 https://raw.githubusercontent.com/cupid940322/iptv-playlist/main/china-local-by-city.m3u8
 
 # 3.临时新增
-https://raw.githubusercontent.com/iptv-org/iptv/gh-pages/countries/cn.m3u
 https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/live.txt
-
-
 http://iptv.cqshushu.com/jiekou.php?jk=m3u&token=bc23511dbc47b606110b43fbfbccfb4d
 https://iptv.cqshushu.com/ysws.php?type=m3u
-
-
+# suxuang
+https://raw.githubusercontent.com/suxuang/myIPTV/main/ipv4.m3u
+# itvlist
+https://raw.githubusercontent.com/mzky/checklist/refs/heads/master/itvlist.m3u
+# 裤佬
+https://iptv.445569.xyz/live.m3u
+# APTV 测试直播源
+https://raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u
+# 广东移动
+https://itv.aptv.app/china-iptv/gdyd.m3u
 
 
 [WHITELIST]
