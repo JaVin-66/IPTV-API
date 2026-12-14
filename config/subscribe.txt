@@ -29,17 +29,16 @@ https://raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u
 https://raw.githubusercontent.com/iptvjs/iptv/main/hc_cntv.m3u
 
 
+# 2.临时新增
+https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/live.txt
+# itvlist
+https://raw.githubusercontent.com/mzky/checklist/refs/heads/master/itvlist.m3u
+# 裤佬
+https://iptv.445569.xyz/live.m3u
+# 电视直播 (m3u格式)
+http://iptv.cqshushu.com/jiekou.php?jk=m3u&token=79db5694ed487c6db6203195cc91a1f7
 
 
-# 2. 临时使用
-# 广东肇庆组播 广东电信
-http://iptv.cqshushu.com/index.php?s=rVRy3_r3Lw9fhLrrrqbAiw&t=multicast&channels=1&format=m3u
-# 广东深圳酒店 广东联通
-http://iptv.cqshushu.com/index.php?s=5LPMOvf_8Vs6jdKMBapraQ&t=hotel&channels=1&format=m3u
-# 广东广州组播 广东电信
-http://iptv.cqshushu.com/index.php?s=boi6BcF-lhf5kPIkJDRYzw&t=multicast&channels=1&format=m3u
-# 广东广州酒店 广东电信
-http://iptv.cqshushu.com/index.php?s=zg3eWdEMR89EaiJCW-P9BA&t=hotel&channels=1&format=m3u
 
 
 
