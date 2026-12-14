@@ -31,34 +31,15 @@ https://raw.githubusercontent.com/iptvjs/iptv/main/hc_cntv.m3u
 
 # 3.临时新增
 https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/live.txt
-http://iptv.cqshushu.com/jiekou.php?jk=m3u&token=bc23511dbc47b606110b43fbfbccfb4d
-https://iptv.cqshushu.com/ysws.php?type=m3u
-# suxuang
-https://raw.githubusercontent.com/suxuang/myIPTV/main/ipv4.m3u
 # itvlist
 https://raw.githubusercontent.com/mzky/checklist/refs/heads/master/itvlist.m3u
 # 裤佬
 https://iptv.445569.xyz/live.m3u
-# APTV 测试直播源
-https://raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u
+
 
 
 # 电视直播 (m3u格式)
 http://iptv.cqshushu.com/jiekou.php?jk=m3u&token=79db5694ed487c6db6203195cc91a1f7
-
-
-# 虎牙直播
-https://cdn.jsdelivr.net/gh/Kimentanm/aptv@master/m3u/ya.m3u
-# 虎牙一起看
-https://cdn.jsdelivr.net/gh/Kimentanm/aptv@refs/heads/master/m3u/yqk.m3u
-# 斗鱼一起看
-https://live.freetv.top/douyuyqk.m3u
-# YY轮播
-https://www.goodiptv.club/yylunbo.m3u?url=https://lunbo.freetv.top
-# BiliBili 直播
-https://www.goodiptv.club/bililive.m3u
-# APTV 广播源
-https://cdn.jsdelivr.net/gh/Kimentanm/aptv@master/m3u/radio.m3u
 
 
 [WHITELIST]
