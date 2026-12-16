@@ -12,15 +12,7 @@ https://raw.githubusercontent.com/kimwang1978/collect-txt/main/bbxx365.txt
 https://raw.githubusercontent.com/kimwang1978/collect-txt/main/others_output.txt
 
 
-# 3.肥羊
-# 哔哩哔哩生活
-https://github.com/mursor1985/LIVE/blob/main/bililive.m3u
-# 虎牙一起看
-https://raw.githubusercontent.com/mursor1985/LIVE/refs/heads/main/huyayqk.m3u
-# 斗鱼一起看
-https://raw.githubusercontent.com/mursor1985/LIVE/refs/heads/main/douyuyqk.m3u
-# YY轮播
-https://raw.githubusercontent.com/mursor1985/LIVE/refs/heads/main/yylunbo.m3u
+
 
 
 
