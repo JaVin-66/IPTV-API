@@ -11,13 +11,6 @@ https://raw.githubusercontent.com/kimwang1978/collect-txt/main/bbxx365.txt
 # 其他未收入频道（others_output）
 https://raw.githubusercontent.com/kimwang1978/collect-txt/main/others_output.txt
 
-# 2.IPTV（CCSH）
-# 完整版（含地方台等）
-https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/live.m3u
-# 直播平台（虎牙、斗鱼、B站、YY）
-https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/live_platforms.m3u
-# 其他未收入频道（others）
-https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/others.txt
 
 # 3.肥羊
 # 哔哩哔哩生活
